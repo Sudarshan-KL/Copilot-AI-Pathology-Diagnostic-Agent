@@ -1,0 +1,22 @@
+{
+"patient":{
+"identifier":"SYN001",
+"gender":"Female",
+"age":55
+},
+
+"clinical_data_standard":
+
+{
+
+"Observation":"LOINC",
+
+"Diagnosis":"ICD-10-CM",
+
+"ClinicalConcept":"SNOMED CT",
+
+"DataFormat":"FHIR Compatible"
+
+}
+
+}

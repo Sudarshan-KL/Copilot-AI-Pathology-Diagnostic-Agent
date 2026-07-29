@@ -1,0 +1,24 @@
+[
+ {
+ "case_id":"PATH001",
+ "specimen_type":"Breast Core Biopsy",
+ "biopsy_site":"Left Breast",
+ "findings":"Irregular glandular structures with increased cellular atypia.",
+ "staining":"ER positive, PR positive",
+ "tumor_marker":"CA15-3 elevated",
+ "cbc":"Normal",
+ "cytology":"Atypical epithelial cells observed"
+ },
+
+
+ {
+ "case_id":"PATH002",
+ "specimen_type":"Lung Biopsy",
+ "biopsy_site":"Right Lung",
+ "findings":"Clusters of abnormal epithelial cells with necrotic areas.",
+ "staining":"CK7 positive",
+ "tumor_marker":"CEA elevated",
+ "cbc":"Mild anemia",
+ "cytology":"Malignant appearing cells reported"
+ }
+]
